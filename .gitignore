@@ -1,0 +1,23 @@
+# Compiled
+*.elc
+*.eln
+
+# Packaging
+.cask/
+.eask/
+.eldev/
+.keg/
+*-autoloads.el
+*-pkg.el
+
+# Built distribution
+dist/
+
+# Backup and editor files
+*~
+\#*\#
+.#*
+.DS_Store
+
+# Undo-tree save-files
+*.~undo-tree
