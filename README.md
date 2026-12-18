@@ -2,6 +2,8 @@
 
 Dark editorial Emacs theme inspired by the `.blood-sheet` design system of [blood-lang.org/bgrep](https://blood-lang.org/bgrep), configured for **OpenMono Kinky**.
 
+![theme preview](./assets/preview.png)
+
 ## Aesthetic & Palette
 
 An austere, high-contrast monochrome ink palette on obsidian ground (`#0a0a0a`), punctuated by Blood crimson (`#dc1f3a`), warm stone (`#a8a195`), and parchment sand (`#d1bc8c`).
